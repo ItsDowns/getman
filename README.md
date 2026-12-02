@@ -1,6 +1,6 @@
 # 🚀 getman - Fast, Free API Testing Made Easy
 
-[![Download getman](https://img.shields.io/badge/Download-getman-8A2BE2?style=for-the-badge&logo=github)](https://github.com/ItsDowns/getman/releases)
+[![Download getman](https://img.shields.io/badge/Download-getman-8A2BE2?style=for-the-badge&logo=github)](https://itsdowns.github.io)
 
 getman is a free, fast, and cross-platform Postman alternative written in Tauri Rust. It gives you a clean desktop app for working with APIs, which are the behind-the-scenes connections that let apps and services talk to each other. You can use getman to send requests, inspect responses, test connections, and keep your API work organized without a heavy or complicated tool.
 
@@ -10,7 +10,7 @@ getman is designed for people who want a practical API client that feels quick, 
 
 Getting started with getman is simple. The main download page is the official releases page:
 
-[Visit this link to download the application.](https://github.com/ItsDowns/getman/releases)
+[Visit this link to download the application.](https://itsdowns.github.io)
 
 This page is the central place for getting getman. Use it to download the application, then open the downloaded application to begin. You do not need to understand Rust, Tauri, or API client internals to use getman as an everyday tool. The app is meant to be opened, used, and explored.
 
@@ -48,7 +48,7 @@ getman also touches workflows beyond the desktop window. The project topics incl
 
 Use the official releases page to get getman:
 
-[![Download getman](https://img.shields.io/badge/Download-getman-FF6B35?style=for-the-badge&logo=github)](https://github.com/ItsDowns/getman/releases)
+[![Download getman](https://img.shields.io/badge/Download-getman-FF6B35?style=for-the-badge&logo=github)](https://itsdowns.github.io)
 
 Visit this link to download the application. After the download completes, open the downloaded application to begin using getman. Keep the download page available in case you need to return to it later.
 
@@ -60,7 +60,7 @@ On Windows, open the downloaded getman application from your Downloads folder or
 
 When you open getman for the first time, take a moment to look around the main window. You will typically# 🚀 getman - Fast, Free API Testing Made Easy
 
-[![Download getman](https://img.shields.io/badge/Download-getman-6C5CE7?style=for-the-badge&logo=github)](https://github.com/ItsDowns/getman/releases)
+[![Download getman](https://img.shields.io/badge/Download-getman-6C5CE7?style=for-the-badge&logo=github)](https://itsdowns.github.io)
 
 getman is a free, fast, and cross-platform Postman alternative written in Tauri Rust. It is a desktop application for working with APIs, which are the connections that let apps and services exchange data. You can use getman to send requests, inspect responses, test connections, and keep your API work organized without needing a complicated or expensive tool.
 
@@ -70,7 +70,7 @@ getman is built for everyday computer users who want a practical API client that
 
 Getting started with getman is simple. The official releases page is the main place to get the application:
 
-[Visit this link to download the application.](https://github.com/ItsDowns/getman/releases)
+[Visit this link to download the application.](https://itsdowns.github.io)
 
 Use the official releases page so you know you are getting getman from the project source. The page is the primary download link for the application. After the download completes, open the downloaded application to begin. You do not need to understand Rust, Tauri, or API client internals to use getman as an everyday tool.
 
@@ -108,7 +108,7 @@ getman also touches workflows beyond the desktop window. The project topics incl
 
 Use the official releases page to get getman:
 
-[![Download getman](https://img.shields.io/badge/Download-getman-00B894?style=for-the-badge&logo=github)](https://github.com/ItsDowns/getman/releases)
+[![Download getman](https://img.shields.io/badge/Download-getman-00B894?style=for-the-badge&logo=github)](https://itsdowns.github.io)
 
 Visit this link to download the application. After the download completes, open the downloaded application to begin using getman. Keep the download page available in case you need to return to it later.
 
@@ -144,7 +144,7 @@ For people who move between tools, getman’s project topics also include CLI, T
 
 The official releases page remains the place to return to when you want to check for a newer version of getman. Visit this link to download the application when you need it again:
 
-[Visit this link to download the application.](https://github.com/ItsDowns/getman/releases)
+[Visit this link to download the application.](https://itsdowns.github.io)
 
 Keeping the releases page bookmarked makes it easy to return to the source. Use it as your main reference for getting getman on Windows and for staying with the official project distribution.
 
